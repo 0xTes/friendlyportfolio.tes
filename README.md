@@ -1,4 +1,4 @@
-# Teslim Yussuph - Digital Portfolio
+# Teslim Yussuph — Digital Portfolio
 
 The portfolio uses a Digital Field Journal structure with five homepage sections:
 Teslim, About, Work, Writing, and Contact. Delivered case-study data remains empty;
@@ -62,10 +62,10 @@ Tailwind remains available via its existing PostCSS integration and token mappin
 - `src/types/`: unchanged provider-independent Article and Project models.
 - `src/lib/substack.ts`: untouched integration boundary, still an uncalled stub.
 
-The older Phase 1 comment in the Substack stub calls retrieval "Phase 2"; the
+The older Phase 1 comment in the Substack stub calls retrieval “Phase 2”; the
 current roadmap deliberately defers that work to Phase 3. No page/component
-fetches external content. The intended boundary remains Substack RSS  integration
-layer  normalized Article[]  writing UI. Later integration will read
+fetches external content. The intended boundary remains Substack RSS → integration
+layer → normalized Article[] → writing UI. Later integration will read
 `SUBSTACK_FEED_URL` centrally, with parsing, caching, and failure handling there.
 
 Deferred: approved real content and imagery, Substack integration, final homepage
@@ -79,4 +79,3 @@ Read the [working agreement](AGENTS.md), [project brief](docs/project-brief.md),
 [content and evidence](docs/content-and-evidence.md), [decisions](docs/decisions.md),
 [checkpoints](docs/checkpoints.md), [visual reference](docs/visual-reference.md),
 and [asset register](docs/asset-register.md) before changing the project.
-
