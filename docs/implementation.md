@@ -3,11 +3,11 @@
 Recorded 2026-12-10. [Checkpoint ledger](checkpoints.md) · [Architecture](architecture.md)
 
 Source inspection and successful execution are different evidence.
-Phase 1 and Phase 2 implementation exists; historical checks remain **reported**
-until rerun. CP-02 accepts the Phase 2 foundation as a baseline, not the final visual
-design. Continue only within the source corrections and review-preview scope recorded
-in CP-03. A commit is not required for checkpoint acceptance; publishing requires
-explicit authorization.
+Phase 1 and Phase 2 implementation exists. The Phase 2 baseline was accepted at CP-02
+after `npm run lint` and `npm run build` passed on 2026-12-10. The 2026-12-17 live
+comparison is recorded in Task 01 and in the visual reference. Final visual acceptance
+remains open. Continue within the current owner-approved microtask sequence and the
+recorded branch scope. Publishing requires explicit authorization.
 
 ## Phase 1 — Architecture and foundation
 
@@ -29,14 +29,16 @@ explicit authorization.
 - **Tasks/status:** source inspection confirms fonts/tokens, cover/sections, shared
   header/footer, inner pages, empty states, responsive rules and focus support.
 - **Out of scope:** live Substack, real case-study population, page-turn behavior.
-- **Acceptance:** review existing changes, functioning responsive routes, accessible
-  navigation and honest empty states; retain the current shell as the pre-reference baseline.
-- **Validation:** fresh lint/build and representative route/keyboard/mobile review
-  belong to CP-02 acceptance, not this documentation-only task. Earlier checks are reported.
-- **Evidence/checkpoint:** CP-02 inventory recorded; acceptance pending. Reconcile
-  the newly prioritized reference before any subsequent visual implementation.
+- **Acceptance/status:** Phase 2 foundation accepted as the baseline for visual work
+  at CP-02. Final visual acceptance remains open pending comparison with the primary
+  scrapbook reference.
+- **Validation:** `npm run lint` and `npm run build` passed on 2026-12-10, including
+  TypeScript validation, static page generation, and route output. Responsive and
+  visual review remains separately scoped and recorded in checkpoints.
+- **Evidence/checkpoint:** CP-02 records owner approval and successful checks. Task 01
+  records the live comparison and remaining visual gaps.
 
-## Governance and checkpoint task — current scope
+## Governance and checkpoint task — completed 2026-12-10
 
 - **Objective:** establish reliable project direction and a resumable baseline.
 - **Prerequisites:** inspect instructions, source, Git state and primary reference.
@@ -48,8 +50,8 @@ explicit authorization.
   role decisions; working links; preserved existing work and index.
 - **Validation:** review tracked/untracked docs, relative links and paths, content
   consistency, preservation comparison, and `git diff --check`. No production build.
-- **Evidence/checkpoint:** record CP-GOV results and remaining decisions. Next is
-  CP-02 review/acceptance, not automatic Phase 3 entry.
+- **Evidence/checkpoint:** CP-GOV records the documentation baseline. CP-02 later
+  accepted the Phase 2 foundation. Task 01 records the live visual comparison.
 
 ## Phase 3 — Live Substack integration (planned, blocked)
 
@@ -91,10 +93,11 @@ explicit authorization.
 
 - **Objective:** reconcile the shell with the primary scrapbook reference across
   the approved initial sequence: Teslim — cover, About, Work, Writing, Contact.
-- **Prerequisites:** CP-04; owner-approved desktop left/right composition, mobile
-  reading order and navigation approach for all five spreads; asset plan, rights,
-  and measurable performance targets. The sequence alone does not authorize layout work.
-- **Tasks:** stage A: approve route/spread map, responsive layouts and evidence slots;
+- **Prerequisites:** CP-04 content checkpoint, Task 01 visual baseline, and owner-approved
+  five-spread planning baseline. Visual scope, evidence and asset permissions, and
+  measurable performance targets must be in place. Final output and interaction
+  mechanics remain open decisions.
+- **Tasks:** stage A: implement the approved route/spread map, responsive layouts and evidence slots;
   stage B: create original or clearly marked temporary assets as each spread takes
   shape, recording source, rights, status, placement and replacement needs; stage C:
   compare static desktop/tablet/mobile spreads at matching viewports; stage D: create

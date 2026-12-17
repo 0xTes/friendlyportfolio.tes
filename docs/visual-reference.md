@@ -1,7 +1,7 @@
 # Visual reference and reconciliation
 
 Primary source: [Gheed scrapbook](https://gheed-scrapbook.vercel.app/#top).
-Read-only browser inspection began 2026-12-09 and continued 2026-12-10.
+Read-only browser inspection began 2026-12-09 and continued 2026-12-10 and 2026-12-17.
 Observations below describe rendered UI, not its source implementation.
 [Brief](project-brief.md) · [Asset register](asset-register.md)
 
@@ -52,26 +52,63 @@ mobile work layouts, menu keyboard behavior, drag gestures, arrow keys, history
 restoration, zoom, reduced-motion behavior, and intermediate breakpoints remain
 unverified. Later comparison must include them where relevant.
 
-## Teslim adaptation: planned, not implemented
+## Live review preview comparison — 2026-12-17
 
-### Approved initial sequence; composition still open
+The deployed review preview at [friendlyportfolio-tes.vercel.app](https://friendlyportfolio-tes.vercel.app/)
+and the [primary reference](https://gheed-scrapbook.vercel.app/#top) were inspected
+in the same in-app browser view. The displayed capture was approximately 544 × 531 px.
+These are screenshot dimensions. CSS viewport size and device-emulation metrics were
+unavailable.
+
+The review preview shows the approved dark teal outer canvas without ivory edge
+patches, warm ruled-paper surfaces, the cover identity and role list, direct section
+links, and five homepage sections. Its initial view is a single paper panel. The About
+section appears as another full-width paper panel. No two-page desktop composition,
+visible central binding, textured surround, layered paper collage, handwritten-style
+annotations, or original spread illustrations appeared in the inspected view. The
+cover action changes the URL to `#about` and moves to the About section. No previous/
+next spread controls or spread counter appeared in the navigation tree.
+
+The Work section retains its honest delivered-work empty state and separately labels
+both planned concepts as planned and unbuilt. Writing has an empty state and says its
+archive is not connected. The browser's page tree exposed the five section anchors;
+this was not a full route, content, or accessibility audit.
+
+At the same displayed viewport, the reference shows its warm paper page against a
+brown textured surround, with handwritten-style marks and personal imagery. Opening
+its menu reveals a right-side overlay. Selecting About moves to its profile page. The
+cover navigation visibly changes the page to the profile view; during this capture the
+URL remained `#top`. The earlier 1280 × 720 reference inspection
+recorded a centered two-page book and bottom previous/next controls. These observations
+describe different inspection sizes and do not establish all responsive behavior.
+
+Final visual acceptance remains open. The review preview still needs matched desktop
+and phone comparisons. In particular, the current inspection did
+not verify the deployment at 320 or 390 px, tablet or wide desktop sizes, touch target
+sizes, keyboard navigation, focus behavior, reduced motion, zoom/reflow, contrast, or
+screen-reader output. Mobile usability remains unverified beyond this captured browser view.
+
+## Teslim adaptation — current baseline and remaining work
+
+### Approved planning baseline; final visual output still open
 
 Teslim's initial portfolio comprises five spreads, in this order: **Teslim — cover,
 About, Work, Writing, Contact**. The reference's observed personal-story spread is
 not part of this initial sequence. The book-like experience is intended for desktop
-and mobile. The approved mobile reading direction is a clear, touch-friendly vertical
-sequence. Desktop page-turn controls and precise navigation mechanics remain
-undecided. One or two further spreads require a later recorded decision. This sequence
-does not accept final visual output.
+and mobile. The proposed desktop layouts, mobile reading order, evidence slots, and
+asset approach are approved as the planning baseline. Mobile uses a clear,
+touch-friendly vertical reading direction. Desktop page-turn controls and precise
+navigation mechanics remain undecided. One or two further spreads require a later
+recorded decision. Final visual approval remains open.
 
 | Aspect | Existing Phase 2 shell | Required reconciliation |
 | --- | --- | --- |
-| Composition | Long scrolling editorial sections | Map the approved five-spread sequence to a close two-page desktop composition and readable mobile order without sacrificing existing direct routes; detailed mapping is pending |
+| Composition | Long scrolling editorial sections | The approved planning baseline maps the five spreads to desktop two-page compositions and a readable mobile order while preserving direct routes. Implementation and visual review remain pending |
 | Character / layering | Flat paper, fine dividers, sparse accents | Independently create layered paper, binding, notes and depth; keep readable content above decoration |
 | Type hierarchy | Instrument Serif / Manrope / IBM Plex Mono | Compare heading density and annotation character; preserve font roles and decide whether existing families can meet the target |
 | Color / surfaces | Paper, ink, blue emphasis, orange and olive accents | Owner-approved adaptation: dark teal outer canvas with no ivory edge patches; keep warm paper leaves and readable contrast |
 | Identity / imagery | Large name and text-only sections | Use Teslim's approved role evidence and personal images; never transplant the reference author's biography or media |
-| Navigation | Six direct route links | Map existing routes and case-study URLs to the approved five-spread sequence; navigation and mobile mechanics remain undecided; do not add an unsupported personal-story spread |
+| Navigation | Direct route links and in-page anchors | Keep approved section order and direct routes. Decide spread controls in the later interaction phase. Do not add an unsupported personal-story spread |
 | Interaction | Hover states only | First establish static composition; add page transitions later as optional enhancement with keyboard and reduced-motion paths |
 | Work / writing | Empty typed collections | Preserve honest empty states until real entries exist; do not manufacture examples to fill the reference layout |
 
@@ -84,10 +121,9 @@ accessibility and performance foundations are constraints, not optional visual t
 
 ## Comparison checkpoints
 
-1. Before visual edits: approve desktop left/right composition and mobile reading
-   order for all five spreads, route mapping, accessible navigation approach,
-   typography/token reconciliation, evidence slots, and per-spread asset plan.
-2. Static proof: compare cover, profile, work, writing and contact at matching
+1. Planning baseline: owner approval recorded at CP-02 for the five-spread sequence,
+   proposed desktop layouts, mobile reading order, evidence slots and asset approach.
+2. Static proof: compare cover, About, Work, Writing and Contact at matching
    desktop/tablet/mobile sizes; record differences in hierarchy, layer depth,
    spacing, navigation and content density. Label temporary assets explicitly.
 3. Final assets: repeat comparison with approved media; inspect crops, readable

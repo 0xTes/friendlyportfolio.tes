@@ -1,6 +1,6 @@
 # Checkpoint ledger
 
-Current record: **2026-12-10**, America/New_York.
+Current record: **2026-12-17**, America/New_York.
 [Roadmap](implementation.md) · [Decisions](decisions.md)
 
 ## Intake baseline
@@ -33,7 +33,7 @@ A pre-edit byte-hash baseline covers all 37 existing tracked/untracked files.
 The original README bytes are retained for append-only comparison. Index entries,
 branch and HEAD are also captured for preservation checks; no history rewrite.
 
-## CP-02 — Phase 2 baseline recorded; acceptance pending
+## CP-02 — Phase 2 baseline; acceptance recorded
 
 Source inspection independently confirms the existing Digital Field Journal shell:
 required routes, typed domain models, curated empty project collection, profile and
@@ -42,14 +42,15 @@ homepage sections, project/article presentation and deliberate empty states.
 Only navigation declares a Client Component. The Substack boundary remains an
 uncalled empty-array stub. No live integration or case-study content exists.
 
-This source inventory is a recorded checkpoint, **not full verified Phase 2
-acceptance**. The current implementation predates the new reference priority and
-approved role wording; preserve it as the pre-reconciliation baseline.
+At the time, this source inventory recorded the implementation before full Phase 2
+acceptance. The owner-approved planning baseline and fresh checks were later recorded
+in CP-02 below. The implementation predates the new reference priority and approved
+role wording; preserve it as the pre-reconciliation baseline.
 
 | Check | Evidence state |
 | --- | --- |
 | Phase 1 lint/build and route/404 checks | Reported in prior handoff; not rerun here |
-| Phase 2 lint/build/type checks | Reported in prior handoff; not rerun here |
+| Phase 2 lint/build/type checks at intake | Reported in prior handoff; not rerun at that intake. Superseded by the successful 2026-12-10 checks recorded in CP-02 below |
 | Phase 2 six routes at 320/390/768/1440/1920px, font/focus/navigation/reduced-motion checks | Reported in prior handoff; not rerun here |
 | Phase 2 contrast and error-free browser review | Reported in prior handoff; not independently renewed |
 | Current source/configuration/package inspection | Independently performed 2026-12-10 |
@@ -58,7 +59,7 @@ approved role wording; preserve it as the pre-reconciliation baseline.
 | Reference inspection | Read-only desktop spread/navigation review 2026-12-09; mobile/tablet follow-up 2026-12-10; limits recorded in visual-reference.md |
 | Local homepage visual comparison baseline | Observed 2026-12-10 at approximately 1280 × 720; visual comparison only, not design acceptance |
 
-### Visual comparison baseline — not design acceptance
+### Visual comparison baseline — final acceptance remains open
 
 At approximately 1280 × 720, the local homepage is a clean, long-scrolling
 typographic portfolio. The reference is a centered scrapbook with a two-page
@@ -80,7 +81,7 @@ The following projects remain planned and unbuilt:
 
 At the time of this baseline note, Phase 2 acceptance was pending the reference-to-page
 mapping and asset plan. The later owner approval and fresh checks are recorded below.
-No final visual design has been approved.
+Final visual acceptance remains open.
 
 ### Owner-approved spread sequence and asset approach — 2026-12-10
 
@@ -89,16 +90,16 @@ The book-like experience is intended on desktop and mobile; mobile must remain
 readable, touch-friendly and comfortable to navigate. One or two additional spreads
 may be considered only by a later recorded decision. Create original or clearly marked
 temporary assets as each spread takes shape and track source, rights, status, placement
-and replacement needs. The scrapbook reference remains primary. The approved planning
-baseline does not claim that the current site matches the reference or approve final
-visual output.
+and replacement needs. The scrapbook reference remains primary. The CP-02 approval
+records the foundation and planning baseline. Visual fidelity and final output remained
+open for later review.
 
 Work must continue to show an honest empty state until approved real work is available.
 The ecommerce catalogue content and quality system and the source-grounded customer
 support system remain planned and unbuilt, never completed case studies.
 
 Phase 2 commit reference: **pending — changes are uncommitted**.
-Phase 2 baseline acceptance: recorded below; final visual acceptance remains pending.
+Phase 2 baseline acceptance: recorded below; final visual acceptance remains open.
 
 ## CP-GOV — Governing documentation
 
@@ -134,9 +135,9 @@ Owner approval and fresh checks recorded 2026-12-10. The initial spreads are **T
 on desktop and mobile; mobile must remain readable, touch-friendly and comfortable to
 navigate. The proposed desktop layouts, mobile reading order, evidence slots and asset
 approach are approved as the planning baseline. This accepts the current Phase 2
-foundation as the baseline for visual work; it does not claim the current site matches
-the scrapbook reference or approve final visual output. The scrapbook reference remains
-the primary visual target.
+foundation as the baseline for visual work. The live site remains visually distinct
+from the scrapbook reference, and final visual output remains unapproved. The scrapbook
+reference remains the primary visual target.
 
 Original or clearly marked temporary assets may be created as each spread takes shape.
 Track source, rights, status, placement and replacement needs. Keep the Work section
@@ -151,36 +152,29 @@ honest and preserve these projects as planned and unbuilt, never completed case 
 | `npm run build` | Passed, including TypeScript validation, static page generation and route output |
 | Earlier restricted-session build/type attempts | Failed attempts are superseded by these successful runs |
 
-These checks establish the Phase 2 foundation checkpoint only. They do not constitute
-visual comparison acceptance or launch verification. No Phase 3 work or final visual
-approval is recorded here.
+These checks establish the Phase 2 foundation checkpoint. Visual comparison acceptance
+and launch verification remain open. No Phase 3 work or final visual approval is
+recorded here.
 
 Documentation commit reference: **pending — no commit authorized or created**.
 The task does not authorize staging, push, merge, deployment, or Phase 3.
 
 ## Outstanding decisions
 
-CP-02 acceptance; evidence for the new role positioning; biography and permissions;
-Substack URL; contact and professional links; resume availability; reference-to-route
-mapping and token/type reconciliation; final assets and rights; project scope and
-data rights; performance targets; hosting and release authorization.
+Final visual acceptance and remaining reference gaps; evidence for the new role
+positioning; biography and permissions; Substack URL; contact and professional links;
+resume availability; typography reconciliation; final assets and rights; project scope
+and data rights; desktop spread controls; performance targets; hosting and release
+authorization.
 P-01 and P-02 remain planned with implementation deferred.
 
 ## Exact next checkpoint
 
-**Reference-led static visual phase on `feature/scrapbook-portfolio`:** begin static
-composition work against the primary scrapbook reference, using the approved five-spread
-planning baseline. Keep mobile accessibility, readable/touch-friendly navigation,
-responsive behavior, honest empty states, and per-asset source/rights/status/placement/
-replacement tracking in scope. Use original or clearly marked temporary assets; do not
-treat the baseline as approval of final visual output. Record matching-viewport
-comparisons and remaining visual differences at the next checkpoint. No Phase 3 work is
-authorized by this checkpoint.
-
-Phase 3 remains separately sequenced and requires the owner's confirmed Substack URL
-and publication rights. The approved planning baseline authorizes the reference-led
-static visual phase described above; it does not authorize Phase 3 or establish final
-visual acceptance.
+**Task 02 — shared spread foundation**, after owner review of the Task 01 visual
+baseline. Work on `feature/scrapbook-portfolio` within the approved visual scope.
+Preserve direct routes, TypeScript architecture, accessible reading order, reduced
+motion support and mobile stacking. Keep the scrapbook reference as the primary visual
+target. Task 01 did not change application code or accept final visual output.
 
 ## CP-03 - Source review and review-preview preparation
 
@@ -228,6 +222,53 @@ comparison and desktop spread navigation remain pending.
 
 ### Next checkpoint
 
-Open the Vercel review preview in the Cloud Browser and compare it with the scrapbook
-reference at matching desktop and mobile sizes. Record visual differences and decide
-the desktop spread-navigation approach before implementing page-turn behavior.
+This CP-03 follow-up was completed as the live visual comparison recorded in Task 01. Matched
+desktop and phone comparisons and desktop spread-navigation decisions remain open.
+
+## Task 01 — Live visual baseline
+
+Recorded 2026-12-17 on branch `feature/scrapbook-portfolio` at HEAD
+`5dd32a7dcc0e1e7dfe1980cc6543fd9aa63f9645`. Git status was clean before this
+documentation update. The review preview was inspected at
+[friendlyportfolio-tes.vercel.app](https://friendlyportfolio-tes.vercel.app/) against
+the [scrapbook reference](https://gheed-scrapbook.vercel.app/#top). This records a
+visual baseline. Final visual acceptance remains open.
+
+### Observed comparison
+
+The displayed in-app browser capture was approximately 544 × 531 px. The deployment
+shows a dark teal outer canvas without ivory edge patches, warm ruled-paper panels,
+the approved role list, direct navigation and the five homepage sections. Its cover
+and About views are single paper panels at this size. The cover action updates the
+hash to `#about` and scrolls to About. No two-page book, binding, textured surround,
+layered paper collage, handwritten-style annotations, original illustrations,
+spread counter or previous/next controls were visible in this capture.
+
+The Work empty state is visible alongside the two separate projects, both labelled
+planned and unbuilt. Writing remains empty and reports that its archive is not
+connected. The reference, in the same displayed view, has a brown textured surround,
+paper with handwritten-style annotations and personal imagery. Its menu opens a
+right-side overlay. Selecting About moves to the profile view. The cover navigation
+visibly changes to the profile page while the URL remained `#top` in this observation.
+Earlier 1280 × 720 reference observations recorded a centered two-page composition and
+bottom previous/next controls. See [visual-reference.md](visual-reference.md) for the
+full observation limits and reconciliation.
+
+### Verification limits and remaining gaps
+
+This review covers the displayed 544 × 531 capture. It leaves the deployment at 320 or
+390 px, tablet and wide desktop sizes, and actual mobile device conditions unchecked.
+Touch target dimensions, keyboard navigation, focus, reduced motion, zoom/reflow,
+contrast, and screen-reader behavior also remain open. Matched desktop and phone
+comparisons remain outstanding.
+
+The deployment does not yet show the reference's two-page desktop composition,
+central binding, texture and layered decoration, handwritten-style notes, personal
+imagery or spread controls. Keep the dark teal and warm-paper adaptation. Preserve
+both planned projects as unbuilt and the delivered-work and writing empty states until
+approved real content is available. No application files changed for Task 01.
+
+### Next checkpoint
+
+After owner review of this baseline, begin **Task 02 — shared spread foundation**.
+Record the implementation checkpoint separately before starting the cover task.
